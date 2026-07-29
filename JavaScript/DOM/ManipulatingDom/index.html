@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="parent">
+      <p>Existing content</p>
+    </div>
+
+    <script>
+      const parent = document.getElementById("parent");
+
+      // Create child1
+      const child1 = document.createElement("div");
+      child1.textContent = "Child 1";
+
+      // Create child2
+      const child2 = document.createElement("div");
+      child2.textContent = "Child 2";
+
+      // Insert child1 at the beginning of parent
+      parent.insertAdjacentElement("afterbegin", child1);
+
+      // Insert child2 at the end of parent
+      parent.insertAdjacentElement("beforeend", child2);
+    </script>
+  </body>
+</html>

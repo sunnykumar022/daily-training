@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <img src="bulboff.webp" alt="lightoff" id="myBulb" onclick="toggleBulb()" />
+
+    <div class="status" id="bulbStatus">Bulb is off</div>
+    <script>
+      let isBulbOn = false;
+      function toggleBulb() {
+        const bulb = document.getElementById("myBulb");
+        const status = document.getElementById("bulbStatus");
+
+        if (isBulbOn) {
+          bulb.src = "bulboff.webp";
+          status.textContent = "bulb is off";
+          isBulbOn = false;
+        } else {
+          bulb.src = "bulbon.webp";
+          status.textContent = "bulb is on";
+          isBulbOn = true;
+        }
+      }
+    </script>
+  </body>
+</html>
