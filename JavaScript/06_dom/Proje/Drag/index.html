@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .items {
+        width: 60%;
+        height: 50px;
+        margin: 0 auto;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 800;
+      }
+      .items-1 {
+        background-color: salmon;
+        width: 200px;
+        height: 100px;
+      }
+
+      .items-2 {
+        width: 200px;
+        height: 100px;
+        background-color: rgb(12, 223, 139);
+        
+      }
+      #container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(500px, 1fr));
+        gap: 2rem;
+        grid-auto-rows: 500px;
+      }
+      .containers {
+        padding: 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+      }
+      .containers:nth-child(1) {
+        background-color: rgb(202, 207, 207);
+      }
+      .containers:nth-child(2) {
+        background-color: azure;
+      }
+      .dragging {
+        opacity: 0.5;
+        border: 2px solid red;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <div class="containers">
+        <div class="items items-1 draggables" draggable="true"><img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?ixid=M3w4MjcwNjd8MHwxfHNlYXJjaHwxfHxiZWF1dGlmdWx8ZW58MHx8fHwxNzg1NzI3NTQ3fDA&ixlib=rb-4.1.0&w=200&h=100&fit=max&q=80" alt=""></div>
+        <div class="items items-1 draggables" draggable="true"><img src="https://images.unsplash.com/photo-1620053580376-3de604e91953?ixid=M3w4MjcwNjd8MHwxfHNlYXJjaHwzfHxiZWF1dGlmdWx8ZW58MHx8fHwxNzg1NzI3NTQ3fDA&ixlib=rb-4.1.0&w=200&h=100&fit=max&q=80" alt=""></div>
+        <div class="items items-1 draggables" draggable="true"><img src="https://images.unsplash.com/photo-1727542065010-5e610bcb68a7?ixid=M3w4MjcwNjd8MHwxfHNlYXJjaHwyfHxiZWF1dGlmdWxsfGVufDB8fHx8MTc4NTcyNzcwOHww&ixlib=rb-4.1.0&w=200&h=100&fit=max&q=80" alt=""></div>
+      </div>
+      <div class="containers">
+        <div class="items items-2 draggables" draggable="true"><img src="https://images.unsplash.com/photo-1772975182983-5e6f2a841815?ixid=M3w4MjcwNjd8MHwxfHNlYXJjaHwxfHxmZ2pofGVufDB8fHx8MTc4NTcyNzkyNXww&ixlib=rb-4.1.0&w=200&h=100&fit=max&q=80" alt=""></div>
+        <div class="items items-2 draggables" draggable="true"><img src="https://images.unsplash.com/photo-1566967381490-f8fa596d126c?ixid=M3w4MjcwNjd8MHwxfHNlYXJjaHwyfHxmZ2pofGVufDB8fHx8MTc4NTcyNzkyNXww&ixlib=rb-4.1.0&w=200&h=100&fit=max&q=80" alt=""></div>
+        <div class="items items-2 draggables" draggable="true"><img src="https://images.unsplash.com/photo-1667840562038-fdf7303056a7?ixid=M3w4MjcwNjd8MHwxfHNlYXJjaHwzfHxmZ2pofGVufDB8fHx8MTc4NTcyNzkyNXww&ixlib=rb-4.1.0&w=200&h=100&fit=max&q=80" alt=""></div>
+      </div>
+    </div>
+
+    <div
+      class="containers"
+      style="background-color: bisque; width: 300px; height: 300px"
+    ></div>
+    <script src="script.js"></script>
+  </body>
+</html>
