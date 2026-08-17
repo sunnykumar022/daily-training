@@ -5,17 +5,18 @@ let products = JSON.parse(localStorage.getItem("products")) || [];
 
 displayProducts();
 
+
 form.addEventListener("submit", function (e) {
   e.preventDefault();
 
-  const product = {
+  const newProduct = {
   name: form.elements["name"].value.trim(),
   category: form.elements["category"].value,
   price: form.elements["price"].value,
   quantity: form.elements["quantity"].value,
 };
 
-  products.push(product);
+  products.push(newProduct);
 
   localStorage.setItem("products", JSON.stringify(products));
 
@@ -23,6 +24,7 @@ form.addEventListener("submit", function (e) {
 
   form.reset();
 });
+
 
 function displayProducts() {
   tbody.innerHTML = "";
@@ -36,8 +38,20 @@ function displayProducts() {
      <td>${product.category}</td>
      <td>${product.price}</td>
      <td>${product.quantity}</td>
+     <td> <button type="submit" id="btn">Delete</button></td>
     `;
     
     tbody.appendChild(row);
+
+    row.querySelector("#btn").addEventListener("click",(e)=>{
+        deleteRow(index);
+    });
   });
+
+}
+
+function deleteRow( index){
+  products.splice(index,1);
+  localStorage.setItem("products",JSON.stringify(products));
+  displayProducts();
 }

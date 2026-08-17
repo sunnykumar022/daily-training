@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form id="user-form">
+        <h1>User Registration form</h1>
+        <div class="input-group">
+            <label for="name">Name</label>
+            <input type="text" placeholder="enter your name">
+        </div>
+        <div class="input-group">
+            <label for="userEmail">Email</label>
+            <input type="email" name="" id="email">
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+
+    <table id="data-table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+
+        </tbody>
+    </table>
+
+
+</body>
+<script>
+    const userform=document.querySelector(".user-form");
+    userform.addEventListener("submit",(e)=>{
+            e.preventDefault();
+            
+    });
+
+</script>
+</html>
